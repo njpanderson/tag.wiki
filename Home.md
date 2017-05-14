@@ -47,7 +47,7 @@ The following is required at bare minimum within the `main.js` source file:
 
 ```
 // require the App class
-const App = require('njp-tag').default;
+const App = require('njp-tag');
 
 // instantiate
 var app = new App();
@@ -67,7 +67,7 @@ The following is required within the `view.js` source file:
 
 ```
 // require the View class
-const View = require('njp-tag/src/View').default;
+const View = require('njp-tag/src/View');
 
 // instantiate view...
 new View({
