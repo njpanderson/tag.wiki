@@ -1,15 +1,15 @@
 ## How tag works
 
-The basic concept of tag is simple: A Template area contains incomplete code which can be completed using items (Droplets) within the Pallet. Once a user is happy they've placed enough Droplets, they can then update the View.
+The basic concept of tag is simple: A [Template](https://github.com/njpanderson/tag/wiki/Templates) area contains incomplete code which can be completed by dragging items ([Droplets](https://github.com/njpanderson/tag/wiki/Droplets)) within the Pallet onto [Drop Zones](https://github.com/njpanderson/tag/wiki/Drop-Zones). Once a user is happy they've placed enough Droplets, they can then update the View.
 
-The View then receives the template re-compiled with all the currently placed Droplets included, and places it into the container you define. The event `tag:update` then runs on the container which allows you to invoke code which might need to act upon the newly replaced code.
+The View then receives the template re-compiled with all the currently placed Droplets included, and places it into the container you define. The event [`tag:update`](https://github.com/njpanderson/tag/wiki/Events) then runs on the container which allows you to invoke code which might need to act upon the newly replaced code.
 
 ## Recommended setup
 
 Before you begin, please note that the below guide is the recommended setup guidance in order to get you started with using tag. If you wish to set things up in a different way, just consider the following:
 
- - tag `require('njp-tag').default` must be instantiated from `App` on the main page of your app.
- - View `require('njp-tag/view').default` must be instantiated from `View` on view page of your app, which is referenced by the settings passed to the `App` constructor, and is set to `"view.html"` by default.
+ - tag `App` must be instantiated from `require('njp-tag').default` on the main page of your app.
+ - View `View` must be instantiated from `require('njp-tag/view').default` on the view page of your app, which is referenced by the settings passed to the `App` constructor, and is set to `view.html` by default.
 
 You can also import the tag/view files with ES2015 imports:
 
