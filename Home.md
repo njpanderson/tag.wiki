@@ -33,13 +33,13 @@ An example for the bare minimum required for tag to work is as follows:
 │   │   ├── palette.json [7]
 ```
 
-[1] Main page for displaying tag's interface.
-[2] View page for displaying tag's view frame.
-[3] Your bootstrapping script for the main class.
-[4] Vour bootstrapping script for the view frame class.
-[5] Any css you wish to use for the view frame.
-[6] The view template.
-[7] Your Droplet palette, in JSON format.
+1. Main page for displaying tag's interface.
+2. View page for displaying tag's view frame.
+3. Your bootstrapping script for the main class.
+4. Vour bootstrapping script for the view frame class.
+5. Any css you wish to use for the view frame.
+6. The view template.
+7. Your Droplet palette, in JSON format.
 
 With the exception of the `html` files and `palette.json`, these are compiled files, usually from somewhere like `src/` in your project's root.
 
