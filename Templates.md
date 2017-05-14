@@ -1,5 +1,3 @@
-# Templates
-
 Creating HTML templates for tag is relatively easy, so long as a few rules are followed.
 
 ## What’s included

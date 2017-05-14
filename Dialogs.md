@@ -1,5 +1,3 @@
-# Dialogs
-
 This is a work in progress tutorial about invoking dialogs.
 
 ```

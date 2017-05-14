@@ -1,5 +1,3 @@
-# Events
-
 There’s currently only one event fired by tag, which is detailed below:
 
 Element | Event | Description

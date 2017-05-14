@@ -1,5 +1,3 @@
-# The toolbar
-
 The toolbar can be customised by editing the `toolbar` property of the instantiation settings object.
 
 The `toolbar` property is an array of objects each defining a single button. The button can either trigger methods on the tag App class, or run totally custom functions. An example toolbar button is as follows:
