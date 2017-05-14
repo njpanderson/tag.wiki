@@ -77,3 +77,7 @@ new View({
 ```
 
 Everything else is pretty much optional. You don't *need* to define View frame CSS or any extra CSS on top of tag itself, but obviously you'll want to make things look a bit nicer so it's recommended.
+
+## API Docs
+
+If you want to read the API docs, they're a work in progress but can be found here: [neilinscotland.net/files/docs/njp-tag/](http://neilinscotland.net/files/docs/njp-tag/).
